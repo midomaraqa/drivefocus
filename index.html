@@ -1,0 +1,1508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <script>
+        // Force scroll to top immediately
+        if (history.scrollRestoration) {
+            history.scrollRestoration = 'manual';
+        }
+        window.scrollTo(0, 0);
+    </script>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    
+    <title>DriveFocus – A focus timer that takes you for a drive</title>
+    <meta name="title" content="DriveFocus – A focus timer that takes you for a drive">
+    <meta name="description" content="DriveFocus plays a slow, ambient drive along real roads while you work. Pick a route, set a focus goal from 15 to 90 minutes, and drive until the timer runs out. Free, runs in the browser.">
+    <meta name="keywords" content="focus timer, study timer, ambient driving, pomodoro alternative, productivity app, ambient sounds">
+    <meta name="author" content="DriveFocus">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="3 days">
+    <meta name="rating" content="General">
+    <link rel="canonical" href="https://drivefocusapp.com/">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://drivefocusapp.com/">
+    <meta property="og:title" content="DriveFocus – A focus timer that takes you for a drive">
+    <meta property="og:description" content="An ambient drive along real roads while you work. Pick a route, set a focus goal, and drive until the timer runs out. Free to use.">
+    <meta property="og:image" content="https://drivefocusapp.com/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="DriveFocus">
+    <meta property="og:locale" content="en_US">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://drivefocusapp.com/">
+    <meta name="twitter:title" content="DriveFocus – A focus timer that takes you for a drive">
+    <meta name="twitter:description" content="An ambient drive along real roads while you work. Pick a route, set a focus goal, and drive until the timer runs out.">
+    <meta name="twitter:image" content="https://drivefocusapp.com/og-image.png">
+    
+    <!-- Structured Data - WebApplication Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "DriveFocus",
+        "alternateName": ["Drive Focus", "DriveFocus App", "DriveFocus Study Timer", "Focus Timer App"],
+        "description": "A unique focus and productivity app featuring ambient driving simulations to help you concentrate during study sessions, work, or deep focus time. Free Pomodoro alternative.",
+        "url": "https://drivefocusapp.com",
+        "applicationCategory": "ProductivityApplication",
+        "operatingSystem": "Web, iOS",
+        "browserRequirements": "Requires JavaScript",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+        },
+        "featureList": [
+            "Pomodoro-style focus timer",
+            "Ambient driving simulations",
+            "Multiple scenic routes worldwide",
+            "Relaxing background sounds (rain, ocean)",
+            "Focus session tracking",
+            "Daily streak tracking",
+            "Customizable focus goals (15-90 minutes)",
+            "Progress statistics",
+            "Free to use"
+        ],
+        "softwareVersion": "1.0.0",
+        "datePublished": "2024-01-01",
+        "author": {
+            "@type": "Organization",
+            "name": "DriveFocus",
+            "url": "https://drivefocusapp.com"
+        }
+    }
+    </script>
+    
+    <!-- Structured Data - FAQ Schema (shows in Google search results!) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "What is the best free study timer app?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "DriveFocus is a unique free study timer app that combines focus sessions with relaxing ambient driving simulations. Unlike traditional Pomodoro timers, it provides an immersive experience with scenic routes from around the world including UK, Germany, USA, and Japan to help you stay focused during study sessions."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How does DriveFocus help with productivity and focus?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "DriveFocus helps productivity by providing a calming ambient environment while you work or study. The gentle driving simulation and optional ambient sounds like rain or ocean waves create the perfect background for deep focus, similar to lo-fi study music but more engaging and interactive."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is DriveFocus good for ADHD focus?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes! Many users with ADHD find DriveFocus helpful because the ambient driving simulation provides just enough visual stimulation to keep the mind engaged without being distracting, making it easier to focus on tasks like studying or working."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is DriveFocus free to use?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, DriveFocus is completely free to use! You can access all focus timer features, scenic routes, and ambient sounds without paying. Optional in-app purchases are available for cosmetic car upgrades."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What makes DriveFocus different from other Pomodoro timers?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Unlike traditional Pomodoro timers that just show a countdown, DriveFocus provides an immersive ambient driving experience through beautiful locations worldwide. This unique approach helps maintain focus by giving your mind something calming to process while you work."
+                }
+            }
+        ]
+    }
+    </script>
+    
+    <!-- Structured Data - Organization -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "DriveFocus",
+        "url": "https://drivefocusapp.com",
+        "logo": "https://drivefocusapp.com/logo.png"
+    }
+    </script>
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json">
+    
+    <!-- iOS/Safari specific -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="DriveFocus">
+    
+    <!-- Android/Chrome specific -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="theme-color" content="#0a0a0a">
+    
+    <!-- General mobile -->
+    <meta name="format-detection" content="telephone=no">
+    <meta name="HandheldFriendly" content="true">
+    
+    <!-- Mapbox -->
+    <script src='https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.js'></script>
+    <link href='https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.css' rel='stylesheet' />
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css?v=35">
+    <link rel="stylesheet" href="mobile-fix.css?v=43">
+    <link rel="stylesheet" href="tablet-fix.css?v=15">
+    <link rel="stylesheet" href="custom-slider.css">
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 32'><rect width='36' height='32' fill='%230a0a0a'/><rect x='4' y='2' width='3' height='28' rx='1.5' fill='white'/><g transform='translate(9 5) skewY(-7)'><rect x='0' y='0' width='7.5' height='7.5' rx='1' fill='%23e91e63'/><rect x='0' y='7.5' width='7.5' height='7.5' rx='1' fill='white'/><rect x='7.5' y='2' width='7.5' height='7.5' rx='1' fill='white'/><rect x='7.5' y='9.5' width='7.5' height='7.5' rx='1' fill='%23e91e63'/><rect x='15' y='0' width='7.5' height='7.5' rx='1' fill='%23e91e63'/><rect x='15' y='7.5' width='7.5' height='7.5' rx='1' fill='white'/></g></svg>">
+
+    <!-- Stripe -->
+    <script src="https://js.stripe.com/v3/"></script>
+
+    <!-- Landing Page Styles -->
+    <style>
+        /* =============================================
+           LANDING PAGE
+        ============================================== */
+        .landing-page {
+            position: fixed;
+            inset: 0;
+            background-image:
+                linear-gradient(45deg, rgba(255, 255, 255, 0.03) 25%, transparent 25%, transparent 75%, rgba(255, 255, 255, 0.03) 75%),
+                linear-gradient(45deg, rgba(255, 255, 255, 0.03) 25%, transparent 25%, transparent 75%, rgba(255, 255, 255, 0.03) 75%);
+            background-color: var(--landing-bg, #0d8a8a);
+            background-position: 0 0, 26px 26px;
+            background-size: 52px 52px;
+            z-index: 1000;
+            overflow-y: auto;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+            font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: white;
+        }
+        .landing-page.hidden { display: none; }
+
+        .landing-nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            padding: 0 20px;
+            z-index: 1100;
+            background: #0b0b0b;
+        }
+        .landing-nav-inner {
+            max-width: 1100px;
+            margin: 0 auto;
+            height: 58px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .landing-nav-logo { display: flex; align-items: center; gap: 10px; }
+        .landing-nav-logo svg { width: 26px; height: 24px; }
+        .landing-nav-logo span {
+            font-size: 16px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        .landing-nav-logo .pink { color: #e91e63; }
+        .landing-nav-links { display: flex; align-items: center; gap: 24px; }
+        .landing-nav-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+        .landing-nav-links a:hover { color: white; }
+        .landing-nav-links a.landing-nav-login {
+            background: #ffd21e;
+            color: #111;
+            padding: 8px 16px;
+        }
+        .landing-nav-links a.landing-nav-login:hover { background: #fff; color: #111; }
+
+        /* Hero: menu-tile layout */
+        .landing-hero {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 118px 20px 70px;
+        }
+        .landing-hero-tag {
+            display: inline-block;
+            background: #ffd21e;
+            color: #111;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 14px;
+            margin-bottom: 18px;
+        }
+        .landing-hero-title {
+            font-size: clamp(30px, 4.6vw, 52px);
+            font-weight: 800;
+            line-height: 1.05;
+            text-transform: uppercase;
+            letter-spacing: -0.5px;
+            max-width: 720px;
+            margin-bottom: 8px;
+        }
+        .landing-hero-sub {
+            font-size: 15px;
+            font-weight: 500;
+            color: rgba(255, 255, 255, 0.85);
+            max-width: 560px;
+            margin-bottom: 34px;
+        }
+
+        .landing-tiles {
+            display: grid;
+            grid-template-columns: 1fr 1.6fr 1fr 1fr;
+            grid-template-rows: 190px 130px;
+            gap: 10px;
+        }
+        .landing-tile {
+            position: relative;
+            padding: 18px 20px;
+            overflow: hidden;
+            border: 3px solid transparent;
+            cursor: pointer;
+            transition: border-color 0.12s ease, filter 0.12s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            text-decoration: none;
+        }
+        .landing-tile:hover { border-color: rgba(255, 255, 255, 0.95); filter: brightness(1.05); }
+        .landing-tile-label {
+            font-size: 20px;
+            font-weight: 800;
+            line-height: 1.1;
+            letter-spacing: -0.2px;
+        }
+        .landing-tile-sub {
+            font-size: 12px;
+            font-weight: 600;
+            opacity: 0.8;
+            margin-top: 5px;
+        }
+        .landing-tile-kicker {
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            opacity: 0.85;
+            margin-bottom: auto;
+        }
+
+        .lt-collection {
+            grid-column: 1;
+            grid-row: 1 / 3;
+            background: #e91e63;
+            color: white;
+        }
+        .lt-map {
+            grid-column: 2 / 4;
+            grid-row: 1;
+            background: #087878;
+            color: white;
+        }
+        .lt-map .landing-tile-bg {
+            position: absolute;
+            inset: 0;
+            background-image:
+                linear-gradient(to top, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0.12) 55%, rgba(0, 0, 0, 0) 100%),
+                url('https://images.unsplash.com/photo-1449034446853-66c86144b0ad?w=1000&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .lt-map > :not(.landing-tile-bg) { position: relative; }
+        .lt-map .landing-tile-label { font-size: 34px; }
+        .lt-how {
+            grid-column: 2;
+            grid-row: 2;
+            background: #2ad4d4;
+            color: #072a2a;
+        }
+        .lt-login {
+            grid-column: 3;
+            grid-row: 2;
+            background: #f4f4f4;
+            color: #111;
+        }
+        .lt-locked {
+            grid-column: 4;
+            grid-row: 1 / 3;
+            background: #075252;
+            color: rgba(255, 255, 255, 0.75);
+            cursor: default;
+        }
+        .lt-locked:hover { border-color: transparent; filter: none; }
+        .lt-locked svg { width: 40px; height: 40px; opacity: 0.5; margin: auto; }
+        .landing-tile-chevrons { width: 40px; margin-bottom: auto; }
+
+        /* Sections — bands fade in and out instead of hard-edged blocks */
+        .landing-band-teal {
+            background: linear-gradient(to bottom,
+                rgba(0, 0, 0, 0) 0%,
+                rgba(0, 0, 0, 0.35) 130px,
+                rgba(0, 0, 0, 0.35) calc(100% - 130px),
+                rgba(0, 0, 0, 0) 100%);
+        }
+        .landing-cta-section {
+            padding-top: 20px;
+        }
+
+        /* Scroll-in reveals */
+        .landing-reveal {
+            opacity: 0;
+            transform: translateY(44px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+        .landing-reveal.in {
+            opacity: 1;
+            transform: none;
+        }
+        .landing-steps .landing-reveal:nth-child(2) { transition-delay: 0.12s; }
+        .landing-steps .landing-reveal:nth-child(3) { transition-delay: 0.24s; }
+        .landing-routes-grid .landing-reveal:nth-child(2) { transition-delay: 0.1s; }
+        .landing-routes-grid .landing-reveal:nth-child(3) { transition-delay: 0.2s; }
+        .landing-routes-grid .landing-reveal:nth-child(4) { transition-delay: 0.3s; }
+        @media (prefers-reduced-motion: reduce) {
+            .landing-reveal { opacity: 1; transform: none; transition: none; }
+        }
+        .landing-section {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 64px 20px;
+            scroll-margin-top: 60px;
+        }
+        .landing-section-title {
+            display: inline-block;
+            background: #ffd21e;
+            color: #111;
+            font-size: 14px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 14px;
+            margin-bottom: 30px;
+        }
+
+        /* Steps */
+        .landing-steps {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+        .landing-step {
+            background: #f4f4f4;
+            color: #111;
+            padding: 20px;
+        }
+        .landing-step-number {
+            font-size: 34px;
+            font-weight: 900;
+            color: #e91e63;
+            line-height: 1;
+            margin-bottom: 12px;
+        }
+        .landing-step-title {
+            font-size: 16px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 6px;
+        }
+        .landing-step-desc { font-size: 13px; font-weight: 500; color: #444; line-height: 1.5; }
+
+        /* Route cards (garage-card style) */
+        .landing-routes-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+        .landing-route-card {
+            background: #f4f4f4;
+            color: #111;
+            border: 3px solid transparent;
+            cursor: pointer;
+            transition: border-color 0.12s ease, transform 0.12s ease;
+            display: flex;
+            flex-direction: column;
+        }
+        .landing-route-card:hover { border-color: rgba(255, 255, 255, 0.95); transform: translateY(-2px); }
+        .landing-route-head {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            padding: 10px 12px;
+        }
+        .landing-route-name { font-size: 14px; font-weight: 800; text-transform: uppercase; }
+        .landing-route-code { font-size: 10px; font-weight: 800; letter-spacing: 1px; color: #999; }
+        .landing-route-img {
+            height: 130px;
+            background-size: cover;
+            background-position: center;
+        }
+        .landing-uk-card .landing-route-img { background-image: url('https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=600&q=80'); }
+        .landing-germany-card .landing-route-img { background-image: url('https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=600&q=80'); }
+        .landing-usa-card .landing-route-img { background-image: url('https://images.unsplash.com/photo-1449034446853-66c86144b0ad?w=600&q=80'); }
+        .landing-japan-card .landing-route-img { background-image: url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=600&q=80'); }
+        .landing-route-ribbon {
+            margin-top: auto;
+            display: flex;
+            justify-content: space-between;
+            padding: 6px 12px;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+        }
+        .rr-cyan { background: #4dd7e8; color: #06333a; }
+        .rr-green { background: #6fd96f; color: #0b2c0b; }
+        .rr-orange { background: #ffab24; color: #3a2400; }
+        .rr-purple { background: #b45cc9; color: #fff; }
+
+        /* CTA */
+        .landing-cta-btn {
+            display: inline-block;
+            background: #ffd21e;
+            color: #111;
+            border: none;
+            font-family: inherit;
+            font-size: 15px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 16px 34px;
+            cursor: pointer;
+            transition: background 0.12s ease;
+        }
+        .landing-cta-btn:hover { background: #fff; }
+        .landing-cta-note { margin-top: 14px; font-size: 12px; color: rgba(255, 255, 255, 0.7); font-weight: 600; }
+
+        /* Footer */
+        .landing-footer { background: #0b0b0b; padding: 26px 20px; }
+        .landing-footer-content {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        .landing-footer-logo { display: flex; align-items: center; gap: 8px; }
+        .landing-footer-logo svg { width: 22px; height: 20px; }
+        .landing-footer-logo span { font-size: 13px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; }
+        .landing-footer-links { display: flex; gap: 20px; }
+        .landing-footer-links a { color: rgba(255, 255, 255, 0.55); text-decoration: none; font-size: 12px; font-weight: 600; }
+        .landing-footer-links a:hover { color: white; }
+        .landing-footer-copy { color: rgba(255, 255, 255, 0.35); font-size: 12px; }
+        /* Auth Modal Overlay */
+        .auth-modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.85);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            z-index: 2000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+        }
+        .auth-modal-overlay.active { display: flex; }
+        .auth-modal {
+            width: 100%;
+            max-width: 420px;
+            padding: 40px;
+            background: #161618;
+            border-radius: 4px;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
+            position: relative;
+            margin: 20px;
+        }
+        .auth-modal-close {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            width: 36px;
+            height: 36px;
+            border: none;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 0;
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 18px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .auth-modal-close:hover { background: rgba(255, 255, 255, 0.2); color: white; }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .landing-nav-links a { display: none; }
+            .landing-nav-links a.landing-nav-login { display: inline-block; }
+            .landing-tiles {
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: auto;
+            }
+            .lt-map { grid-column: 1 / 3; grid-row: 1; min-height: 170px; }
+            .lt-collection { grid-column: 1; grid-row: 2; min-height: 130px; }
+            .lt-locked { grid-column: 2; grid-row: 2; }
+            .lt-how { grid-column: 1; grid-row: 3; min-height: 110px; }
+            .lt-login { grid-column: 2; grid-row: 3; }
+            .landing-steps { grid-template-columns: 1fr; }
+            .landing-routes-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 560px) {
+            .landing-hero { padding-top: 96px; }
+            .landing-section { padding: 48px 20px; }
+            .landing-routes-grid { grid-template-columns: 1fr; }
+        }
+
+        @media (max-width: 500px) {
+            .auth-modal {
+                padding: 30px 20px;
+                margin: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- =============================================
+     LANDING PAGE (shown to unsigned users)
+============================================== -->
+<div id="landing-page" class="landing-page">
+
+    <!-- Navigation -->
+    <nav class="landing-nav">
+        <div class="landing-nav-inner">
+            <div class="landing-nav-logo">
+                <svg viewBox="0 0 36 32" fill="none">
+                    <rect x="4" y="2" width="3" height="28" rx="1.5" fill="white"/>
+                    <g transform="translate(9 5) skewY(-7)">
+                        <rect x="0" y="0" width="7.5" height="7.5" rx="1" fill="#e91e63"/>
+                        <rect x="0" y="7.5" width="7.5" height="7.5" rx="1" fill="white"/>
+                        <rect x="7.5" y="2" width="7.5" height="7.5" rx="1" fill="white"/>
+                        <rect x="7.5" y="9.5" width="7.5" height="7.5" rx="1" fill="#e91e63"/>
+                        <rect x="15" y="0" width="7.5" height="7.5" rx="1" fill="#e91e63"/>
+                        <rect x="15" y="7.5" width="7.5" height="7.5" rx="1" fill="white"/>
+                    </g>
+                </svg>
+                <span>Drive<span class="pink">Focus</span></span>
+            </div>
+            <div class="landing-nav-links">
+                <a href="#how">How it works</a>
+                <a href="#routes">Routes</a>
+                <a href="#" class="landing-nav-login" onclick="openAuthModal(); return false;">Log in</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero / menu tiles -->
+    <section class="landing-hero">
+        <div class="landing-hero-tag">Free Focus Timer</div>
+        <h1 class="landing-hero-title">A focus timer that takes you for a drive</h1>
+        <p class="landing-hero-sub">Pick a real road, set a session, and let the car cruise while you work. Ambient driving instead of a countdown.</p>
+
+        <div class="landing-tiles">
+            <div class="landing-tile lt-collection" onclick="openAuthModal()">
+                <div class="landing-tile-kicker">Garage</div>
+                <div class="landing-tile-label">Collection</div>
+                <div class="landing-tile-sub">Earn credits. Buy cars. Seven to collect.</div>
+            </div>
+            <div class="landing-tile lt-map" onclick="openAuthModal()">
+                <div class="landing-tile-bg"></div>
+                <div class="landing-tile-kicker">Start Driving</div>
+                <div class="landing-tile-label">World Map</div>
+                <div class="landing-tile-sub">16 real routes &middot; UK &middot; Germany &middot; USA &middot; Japan</div>
+            </div>
+            <a class="landing-tile lt-how" href="#how">
+                <svg class="landing-tile-chevrons" viewBox="0 0 36 32" fill="currentColor"><path d="M3 2 L14 16 L3 30 L10 30 L21 16 L10 2 Z"/><path d="M16 2 L27 16 L16 30 L23 30 L34 16 L23 2 Z"/></svg>
+                <div class="landing-tile-label">How It Works</div>
+            </a>
+            <div class="landing-tile lt-login" onclick="openAuthModal()">
+                <div class="landing-tile-label">Log In</div>
+                <div class="landing-tile-sub">Or play as guest</div>
+            </div>
+            <div class="landing-tile lt-locked">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="10" width="16" height="11" rx="1"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+                <div class="landing-tile-label">More Routes</div>
+                <div class="landing-tile-sub">In progress</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it works -->
+    <div class="landing-band-teal" id="how">
+        <section class="landing-section">
+            <div class="landing-section-title landing-reveal">How It Works</div>
+            <div class="landing-steps">
+                <div class="landing-step landing-reveal">
+                    <div class="landing-step-number">01</div>
+                    <h3 class="landing-step-title">Pick a Route</h3>
+                    <p class="landing-step-desc">Sixteen real roads traced on a live map, from London at night to Japanese mountain passes.</p>
+                </div>
+                <div class="landing-step landing-reveal">
+                    <div class="landing-step-number">02</div>
+                    <h3 class="landing-step-title">Set a Goal</h3>
+                    <p class="landing-step-desc">15 to 90 minutes, or type your own. Finish it and you earn credits for the garage.</p>
+                </div>
+                <div class="landing-step landing-reveal">
+                    <div class="landing-step-number">03</div>
+                    <h3 class="landing-step-title">Drive</h3>
+                    <p class="landing-step-desc">The car handles itself. Tyre hum, rain or waves in the background while you get to work.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Routes -->
+    <section class="landing-section" id="routes">
+        <div class="landing-section-title landing-reveal">Destinations</div>
+        <div class="landing-routes-grid">
+            <div class="landing-route-card landing-reveal landing-uk-card" onclick="openAuthModal()">
+                <div class="landing-route-head">
+                    <span class="landing-route-name">United Kingdom</span>
+                    <span class="landing-route-code">GB</span>
+                </div>
+                <div class="landing-route-img"></div>
+                <div class="landing-route-ribbon rr-cyan"><span>4 Routes</span></div>
+            </div>
+            <div class="landing-route-card landing-reveal landing-germany-card" onclick="openAuthModal()">
+                <div class="landing-route-head">
+                    <span class="landing-route-name">Germany</span>
+                    <span class="landing-route-code">DE</span>
+                </div>
+                <div class="landing-route-img"></div>
+                <div class="landing-route-ribbon rr-green"><span>4 Routes</span></div>
+            </div>
+            <div class="landing-route-card landing-reveal landing-usa-card" onclick="openAuthModal()">
+                <div class="landing-route-head">
+                    <span class="landing-route-name">United States</span>
+                    <span class="landing-route-code">US</span>
+                </div>
+                <div class="landing-route-img"></div>
+                <div class="landing-route-ribbon rr-orange"><span>4 Routes</span></div>
+            </div>
+            <div class="landing-route-card landing-reveal landing-japan-card" onclick="openAuthModal()">
+                <div class="landing-route-head">
+                    <span class="landing-route-name">Japan</span>
+                    <span class="landing-route-code">JP</span>
+                </div>
+                <div class="landing-route-img"></div>
+                <div class="landing-route-ribbon rr-purple"><span>4 Routes</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="landing-section landing-cta-section">
+        <button class="landing-cta-btn landing-reveal" onclick="openAuthModal()">Start Driving &mdash; Free</button>
+        <p class="landing-cta-note landing-reveal">Runs in the browser. No install, no card. Guest mode works, it just won't save.</p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="landing-footer">
+        <div class="landing-footer-content">
+            <div class="landing-footer-logo">
+                <svg viewBox="0 0 36 32" fill="none">
+                    <rect x="4" y="2" width="3" height="28" rx="1.5" fill="white"/>
+                    <g transform="translate(9 5) skewY(-7)">
+                        <rect x="0" y="0" width="7.5" height="7.5" rx="1" fill="#e91e63"/>
+                        <rect x="0" y="7.5" width="7.5" height="7.5" rx="1" fill="white"/>
+                        <rect x="7.5" y="2" width="7.5" height="7.5" rx="1" fill="white"/>
+                        <rect x="7.5" y="9.5" width="7.5" height="7.5" rx="1" fill="#e91e63"/>
+                        <rect x="15" y="0" width="7.5" height="7.5" rx="1" fill="#e91e63"/>
+                        <rect x="15" y="7.5" width="7.5" height="7.5" rx="1" fill="white"/>
+                    </g>
+                </svg>
+                <span>Drive<span style="color: #e91e63">Focus</span></span>
+            </div>
+            <div class="landing-footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="mailto:mido_maraqa@outlook.com">Contact</a>
+            </div>
+            <div class="landing-footer-copy">&copy; 2026 DriveFocus. All rights reserved.</div>
+        </div>
+    </footer>
+</div>
+
+<!-- =============================================
+     AUTH MODAL (overlay on landing page)
+============================================== -->
+<div id="auth-modal-overlay" class="auth-modal-overlay">
+    <div class="auth-modal">
+        <button class="auth-modal-close" onclick="closeAuthModal()">✕</button>
+        
+        <div class="auth-logo" style="margin-bottom: 30px;">
+            <svg viewBox="0 0 36 32" fill="none">
+                <rect x="4" y="2" width="3" height="28" rx="1.5" fill="white"/>
+                <g transform="translate(9 5) skewY(-7)">
+                    <rect x="0" y="0" width="7.5" height="7.5" rx="1" fill="#e91e63"/>
+                    <rect x="0" y="7.5" width="7.5" height="7.5" rx="1" fill="white"/>
+                    <rect x="7.5" y="2" width="7.5" height="7.5" rx="1" fill="white"/>
+                    <rect x="7.5" y="9.5" width="7.5" height="7.5" rx="1" fill="#e91e63"/>
+                    <rect x="15" y="0" width="7.5" height="7.5" rx="1" fill="#e91e63"/>
+                    <rect x="15" y="7.5" width="7.5" height="7.5" rx="1" fill="white"/>
+                </g>
+            </svg>
+            <span>Drive<span class="pink">Focus</span></span>
+        </div>
+        
+        <div class="auth-tabs">
+            <button class="auth-tab active" onclick="showAuthTab('login')">Login</button>
+            <button class="auth-tab" onclick="showAuthTab('signup')">Sign Up</button>
+        </div>
+        
+        <div id="auth-error" class="auth-error"></div>
+        
+        <!-- Login Form -->
+        <div id="login-form" class="auth-form">
+            <input type="email" id="login-email" placeholder="Email" class="auth-input">
+            <input type="password" id="login-password" placeholder="Password" class="auth-input">
+            <button class="auth-btn primary" onclick="handleEmailLogin()">Login</button>
+        </div>
+        
+        <!-- Signup Form -->
+        <div id="signup-form" class="auth-form" style="display: none;">
+            <input type="text" id="signup-name" placeholder="Display Name" class="auth-input">
+            <input type="email" id="signup-email" placeholder="Email" class="auth-input">
+            <input type="password" id="signup-password" placeholder="Password" class="auth-input">
+            <button class="auth-btn primary" onclick="handleEmailSignup()">Create Account</button>
+        </div>
+        
+        <div class="auth-divider">
+            <span>or</span>
+        </div>
+        
+        <button class="auth-btn google" onclick="handleGoogleSignIn()">
+            <svg viewBox="0 0 24 24" width="20" height="20">
+                <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+                <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+                <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/>
+                <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
+            </svg>
+            Continue with Google
+        </button>
+        
+        <button class="auth-btn guest" onclick="continueAsGuest()">
+            Continue as Guest
+        </button>
+        
+        <p class="guest-note">Guest progress will not be saved</p>
+    </div>
+</div>
+
+<!-- =============================================
+     MAP LAYER
+============================================== -->
+<div id="map-layer"></div>
+<div class="map-vignette"></div>
+
+<!-- =============================================
+     SCREEN 1: HOMEPAGE
+============================================== -->
+<div id="screen-home" class="screen">
+    <div class="brand-header">
+        <div class="brand-logo">
+            <svg viewBox="0 0 36 32" fill="none">
+                <rect x="4" y="2" width="3" height="28" rx="1.5" fill="white"/>
+                <g transform="translate(9 5) skewY(-7)">
+                    <rect x="0" y="0" width="7.5" height="7.5" rx="1" fill="#e91e63"/>
+                    <rect x="0" y="7.5" width="7.5" height="7.5" rx="1" fill="white"/>
+                    <rect x="7.5" y="2" width="7.5" height="7.5" rx="1" fill="white"/>
+                    <rect x="7.5" y="9.5" width="7.5" height="7.5" rx="1" fill="#e91e63"/>
+                    <rect x="15" y="0" width="7.5" height="7.5" rx="1" fill="#e91e63"/>
+                    <rect x="15" y="7.5" width="7.5" height="7.5" rx="1" fill="white"/>
+                </g>
+            </svg>
+        </div>
+        <div class="brand-name">Drive<span>Focus</span></div>
+        <div class="user-info">
+            <div class="user-credits-display">
+                <span class="credits-icon">FC</span>
+                <span id="user-credits">0</span>
+            </div>
+            <div class="user-avatar" onclick="handleSignOut()" title="Sign out">
+                <span id="user-name">User</span>
+                <svg class="logout-icon" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 2v9"/><path d="M17.7 6.3a8 8 0 1 1-11.4 0"/></svg>
+            </div>
+        </div>
+    </div>
+
+    <div class="home-tiles">
+        <div class="home-tile tile-drive" onclick="goToCountries()">
+            <svg class="tile-drive-chevrons" viewBox="0 0 36 32" fill="currentColor" preserveAspectRatio="xMidYMid meet"><path d="M3 2 L14 16 L3 30 L10 30 L21 16 L10 2 Z"/><path d="M16 2 L27 16 L16 30 L23 30 L34 16 L23 2 Z"/></svg>
+            <div class="tile-text">
+                <div class="tile-label">Start Driving</div>
+                <h2 class="tile-title">World<br>Map</h2>
+                <div class="tile-sub">16 routes &middot; 4 countries</div>
+            </div>
+        </div>
+
+        <div class="home-tile tile-stats">
+            <div class="tile-label">This Week</div>
+            <div class="home-stats" id="home-stats">
+                <div class="home-stat">
+                    <div class="home-stat-value" id="stat-total-time">0h 0m</div>
+                    <div class="home-stat-label">Focus Time</div>
+                </div>
+                <div class="home-stat">
+                    <div class="home-stat-value" id="stat-routes-completed">0</div>
+                    <div class="home-stat-label">Routes</div>
+                </div>
+                <div class="home-stat">
+                    <div class="home-stat-value" id="stat-streak">0</div>
+                    <div class="home-stat-label">Day Streak</div>
+                </div>
+                <div class="home-stat">
+                    <div class="home-stat-value" id="stat-distance">0 mi</div>
+                    <div class="home-stat-label">Distance</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="home-tile tile-car" onclick="openCarShop('owned')">
+            <div class="tile-label">My Cars</div>
+            <div class="home-car-preview" id="home-car-preview"></div>
+            <div class="home-car-meta">
+                <span class="home-car-name" id="home-car-name">Sedan</span>
+                <span class="home-car-miles" id="home-car-miles">0.0 mi</span>
+            </div>
+        </div>
+
+        <div class="home-tile tile-garage" onclick="openCarShop('shop')">
+            <div class="tile-label">Garage</div>
+            <div class="tile-sub">Spend your credits</div>
+            <svg class="tile-chevrons" viewBox="0 0 36 32" fill="currentColor"><path d="M3 2 L14 16 L3 30 L10 30 L21 16 L10 2 Z"/><path d="M16 2 L27 16 L16 30 L23 30 L34 16 L23 2 Z"/></svg>
+        </div>
+
+        <div class="home-tile tile-settings" onclick="openSettings()">
+            <div class="tile-label">Settings</div>
+            <svg class="tile-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+        </div>
+    </div>
+
+    <div class="home-menu-tagline">Ambient driving for focus</div>
+
+    <div class="legal-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <span>&middot;</span>
+        <a href="terms.html">Terms of Service</a>
+    </div>
+</div>
+
+<!-- =============================================
+     SCREEN 2: COUNTRY SELECTION
+============================================== -->
+<div id="screen-countries" class="screen">
+    <div class="top-nav">
+        <div class="nav-arrow" onclick="goToHome()">‹‹</div>
+        <div class="nav-tabs">
+            <div class="nav-tab active">HOME</div>
+            <div class="nav-tab" onclick="openCarShop()">GARAGE</div>
+            <div class="nav-tab" onclick="openSettings()">SETTINGS</div>
+        </div>
+        <div class="nav-arrow">››</div>
+    </div>
+
+    <div class="card-selector" id="country-cards"></div>
+</div>
+
+<!-- =============================================
+     SCREEN 3: ROUTE SELECTION
+============================================== -->
+<div id="screen-routes" class="screen">
+    <div class="top-nav">
+        <div class="nav-arrow" onclick="goToCountries()">‹‹</div>
+        <div class="nav-tabs">
+            <div class="nav-tab active" id="routes-tab-name">ROUTES</div>
+            <div class="nav-tab" onclick="openCarShop()">GARAGE</div>
+            <div class="nav-tab" onclick="openSettings()">SETTINGS</div>
+        </div>
+        <div class="nav-arrow">››</div>
+    </div>
+
+    <div class="back-btn" style="top: 20px; left: 24px;" onclick="goToCountries()">← Back</div>
+
+    <div class="card-selector" id="route-cards"></div>
+</div>
+
+<!-- =============================================
+     SCREEN 4: DRIVE MODE
+============================================== -->
+<div id="screen-drive" class="screen">
+    <!-- Car Avatar -->
+    <div class="car-avatar" id="car-avatar"></div>
+
+    <!-- Top Left - Route Info + Goal bar stacked so the bar always sits
+         below the card regardless of how tall the card grows -->
+    <div class="drive-hud-left">
+        <div class="drive-route-info">
+            <div class="route-icon"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg></div>
+            <div class="route-text">
+                <h3 id="drive-name">Loading...</h3>
+                <p id="drive-info">Calculating route...</p>
+                <p class="drive-weather" id="drive-weather"></p>
+            </div>
+        </div>
+
+        <!-- Focus Goal Progress (under route info) -->
+        <div class="focus-goal-bar" id="focus-goal-bar">
+            <div class="goal-progress" id="goal-progress"></div>
+            <div class="goal-text" id="goal-text">0:00 / 25:00</div>
+        </div>
+    </div>
+
+    <!-- Top Right - Status -->
+    <div class="drive-status">
+        <div class="status-badge">
+            <div class="status-dot"></div>
+            <div class="status-text">Driving</div>
+        </div>
+        <div class="speed-limit" id="speed-limit">70</div>
+    </div>
+
+    <!-- Bottom Left - Speed Display -->
+    <div class="speed-panel">
+        <div class="speed-main">
+            <div class="speed-value" id="speed-value">0</div>
+            <div class="speed-unit" id="speed-unit">MPH</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-block">
+            <div class="stat-value" id="time-value">0:00</div>
+            <div class="stat-label">Session</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-block">
+            <div class="stat-value" id="dist-value">0.0</div>
+            <div class="stat-label" id="dist-label">Miles</div>
+        </div>
+    </div>
+
+    <!-- Ambient Sound Selector -->
+    <div class="ambient-selector" id="ambient-selector">
+        <div class="ambient-label">AMBIENT</div>
+        <div class="ambient-buttons">
+            <button type="button" class="ambient-btn active" data-sound="none" onclick="playAmbient('none')">Off</button>
+            <button type="button" class="ambient-btn" data-sound="rain" onclick="playAmbient('rain')">Rain</button>
+            <button type="button" class="ambient-btn" data-sound="ocean" onclick="playAmbient('ocean')">Sea</button>
+        </div>
+        <div class="ambient-volume-control" id="ambient-volume-control">
+            <input type="range" class="ambient-volume-slider" id="ambient-volume" min="0" max="100" value="2" oninput="setAmbientVolume(this.value)" onchange="setAmbientVolume(this.value)" ontouchmove="setAmbientVolume(this.value)">
+        </div>
+    </div>
+
+    <!-- Bottom Right - Controls -->
+    <div class="control-panel">
+        <div class="control-btn active" id="btn-sound" onclick="toggleTyreSound()">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"/>
+            </svg>
+        </div>
+        <div class="control-btn" onclick="openSettings()">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="3"/>
+                <path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/>
+            </svg>
+        </div>
+        <button class="btn-pause" id="btn-pause" onclick="pauseDrive()"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg></button>
+        <button class="btn-drive" id="btn-drive" onclick="toggleDrive()">Start Focus</button>
+    </div>
+
+</div>
+
+<!-- =============================================
+     SETTINGS OVERLAY
+============================================== -->
+<div class="settings-overlay" id="settings-overlay" onclick="closeSettings(event)">
+    <div class="settings-panel" onclick="event.stopPropagation()">
+        <div class="settings-header">
+            <div class="settings-title">Settings</div>
+            <button class="settings-close" onclick="closeSettings()">✕</button>
+        </div>
+        <div class="settings-body">
+            <div class="setting-row">
+                <div class="setting-label">Tyre Sound</div>
+                <div class="toggle on" id="toggle-tyre" onclick="toggleSetting('tyre')"></div>
+            </div>
+            <div class="setting-row">
+                <div class="setting-label">Volume</div>
+                <input type="range" min="0" max="100" value="50" class="volume-slider" id="volume-slider" oninput="adjustVolume(this.value)">
+            </div>
+            <div class="setting-row">
+                <div class="setting-label">Loop Route</div>
+                <div class="toggle on" id="toggle-loop" onclick="toggleSetting('loop')"></div>
+            </div>
+            <div class="setting-row">
+                <div class="setting-label">Show Speed</div>
+                <div class="toggle on" id="toggle-speed" onclick="toggleSetting('speed')"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- =============================================
+     FOCUS GOAL MODAL
+============================================== -->
+<div class="modal-overlay" id="goal-modal" onclick="closeGoalModal(event)">
+    <div class="modal-panel" onclick="event.stopPropagation()">
+        <div class="modal-header">
+            <h2>Set Focus Goal</h2>
+            <button class="modal-close" onclick="closeGoalModal()">✕</button>
+        </div>
+        <div class="modal-body">
+            <p class="modal-desc">How long do you want to focus?</p>
+            
+            <div class="goal-options">
+                <button class="goal-option" onclick="selectGoal(15)">15 min</button>
+                <button class="goal-option" onclick="selectGoal(25)">25 min</button>
+                <button class="goal-option" onclick="selectGoal(30)">30 min</button>
+                <button class="goal-option" onclick="selectGoal(45)">45 min</button>
+                <button class="goal-option" onclick="selectGoal(60)">60 min</button>
+                <button class="goal-option" onclick="selectGoal(90)">90 min</button>
+            </div>
+            
+            <div class="custom-goal">
+                <label>Or set custom (minutes):</label>
+                <input type="number" id="custom-goal-input" min="1" max="180" placeholder="25">
+            </div>
+            
+            <div class="goal-actions">
+                <button class="btn-skip" onclick="skipGoal()">Skip Goal</button>
+                <button class="btn-start-goal" onclick="startWithGoal()">Start Focus</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- =============================================
+     GOAL COMPLETE MODAL
+============================================== -->
+<div class="goal-complete-modal" id="goal-complete-modal">
+    <div class="goal-complete-content">
+        <div class="goal-complete-icon"><svg viewBox="0 0 24 24" width="42" height="42" fill="none" stroke="#4caf50" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 L10 18.5 L20 6.5"/></svg></div>
+        <div class="goal-complete-title">Goal Complete</div>
+        <div class="goal-complete-subtitle">Session goal reached. Nice driving.</div>
+        <div class="goal-complete-stats">
+            <div class="goal-stat">
+                <div class="goal-stat-value" id="complete-time">25:00</div>
+                <div class="goal-stat-label">Time</div>
+            </div>
+            <div class="goal-stat">
+                <div class="goal-stat-value" id="complete-distance">0.0</div>
+                <div class="goal-stat-label">Miles</div>
+            </div>
+            <div class="goal-stat">
+                <div class="goal-stat-value" id="complete-credits">+10</div>
+                <div class="goal-stat-label">Credits</div>
+            </div>
+        </div>
+        <button class="btn-goal-continue" onclick="closeGoalComplete()">Continue Driving</button>
+    </div>
+</div>
+
+<!-- =============================================
+     SESSION SUMMARY MODAL
+============================================== -->
+<div class="session-summary-modal" id="session-summary-modal">
+    <div class="session-summary-content">
+        <div class="summary-header">
+            <div class="summary-icon"><svg viewBox="0 0 24 24" width="34" height="34" fill="currentColor"><path d="M4 2h2v20H4z"/><path d="M7 3h4v4H7zM15 3h4v4h-4zM11 7h4v4h-4zM7 11h4v4H7zM15 11h4v4h-4z" opacity="0.9"/></svg></div>
+            <h2>Session Complete</h2>
+            <p class="summary-route-name" id="summary-route-name">London Night</p>
+        </div>
+        
+        <div class="summary-stats">
+            <div class="summary-stat">
+                <div class="summary-stat-value" id="summary-time">0:00</div>
+                <div class="summary-stat-label">Time</div>
+            </div>
+            <div class="summary-stat">
+                <div class="summary-stat-value" id="summary-distance">0.0</div>
+                <div class="summary-stat-label">Miles</div>
+            </div>
+            <div class="summary-stat">
+                <div class="summary-stat-value" id="summary-credits">+0</div>
+                <div class="summary-stat-label">Credits</div>
+            </div>
+        </div>
+        
+        <div class="summary-progress">
+            <div class="summary-progress-label">
+                <span>Route Progress</span>
+                <span id="summary-progress-percent">0%</span>
+            </div>
+            <div class="summary-progress-bar">
+                <div class="summary-progress-fill" id="summary-progress-fill"></div>
+            </div>
+        </div>
+        
+        <button class="summary-btn" onclick="closeSummaryAndGoToRoutes()">
+            Continue
+        </button>
+    </div>
+</div>
+
+
+<!-- =============================================
+     CAR SHOP MODAL
+============================================== -->
+<div class="car-shop-modal" id="car-shop-modal">
+    <div class="car-shop-content">
+        <div class="car-shop-header">
+            <h2>Garage</h2>
+            <div class="shop-header-right">
+                <button class="buy-credits-btn" onclick="openCreditShop()">
+                    Buy Credits
+                </button>
+                <div class="car-shop-credits">
+                    <span class="credits-icon">FC</span>
+                    <span id="shop-credits-display">0</span>
+                </div>
+            </div>
+            <button class="car-shop-close" onclick="closeCarShop()">✕</button>
+        </div>
+
+        <div class="shop-tabs">
+            <button class="shop-tab" id="shop-tab-owned" onclick="openCarShop('owned')">My Cars</button>
+            <button class="shop-tab" id="shop-tab-shop" onclick="openCarShop('shop')">Buy Cars</button>
+        </div>
+
+        <div class="car-shop-grid" id="car-shop-grid">
+            <!-- Cars will be added here by JavaScript -->
+        </div>
+    </div>
+</div>
+
+<!-- =============================================
+     SEATBELT ANIMATION
+============================================== -->
+<div class="seatbelt-overlay" id="seatbelt-overlay">
+    <div class="seatbelt-content">
+        <div class="seatbelt-icon" id="seatbelt-icon">
+            <svg viewBox="0 0 100 120" fill="none">
+                <!-- Head -->
+                <circle cx="50" cy="18" r="12" fill="#e91e63"/>
+                <!-- Body -->
+                <path d="M35 35 C35 35 30 55 32 75 L38 75 L42 55 L58 55 L62 75 L68 75 C70 55 65 35 65 35 C65 32 60 30 50 30 C40 30 35 32 35 35Z" fill="#e91e63"/>
+                <!-- Seatbelt diagonal -->
+                <path d="M68 30 L32 70" stroke="#1a1a1a" stroke-width="6" stroke-linecap="round"/>
+                <!-- Seatbelt horizontal (lap belt) -->
+                <path d="M30 68 L70 68" stroke="#1a1a1a" stroke-width="6" stroke-linecap="round"/>
+                <!-- Legs -->
+                <path d="M38 75 C36 90 34 105 30 115" stroke="#e91e63" stroke-width="10" stroke-linecap="round"/>
+                <path d="M62 75 C64 90 66 105 70 115" stroke="#e91e63" stroke-width="10" stroke-linecap="round"/>
+            </svg>
+        </div>
+        
+        <div class="seatbelt-text">
+            <h2 id="seatbelt-title">Fasten Your Seatbelt</h2>
+            <p id="seatbelt-subtitle">Click to buckle up before driving</p>
+        </div>
+        
+        <button class="seatbelt-btn" id="seatbelt-btn" onclick="buckleSeatbelt()">
+            Click to Buckle
+        </button>
+        
+        <!-- Success State -->
+        <div class="seatbelt-success">
+            <div class="success-icon-svg">
+                <svg viewBox="0 0 100 120" fill="none">
+                    <!-- Head -->
+                    <circle cx="50" cy="18" r="12" fill="#4caf50"/>
+                    <!-- Body -->
+                    <path d="M35 35 C35 35 30 55 32 75 L38 75 L42 55 L58 55 L62 75 L68 75 C70 55 65 35 65 35 C65 32 60 30 50 30 C40 30 35 32 35 35Z" fill="#4caf50"/>
+                    <!-- Seatbelt diagonal -->
+                    <path d="M68 30 L32 70" stroke="#1a1a1a" stroke-width="6" stroke-linecap="round"/>
+                    <!-- Seatbelt horizontal (lap belt) -->
+                    <path d="M30 68 L70 68" stroke="#1a1a1a" stroke-width="6" stroke-linecap="round"/>
+                    <!-- Legs -->
+                    <path d="M38 75 C36 90 34 105 30 115" stroke="#4caf50" stroke-width="10" stroke-linecap="round"/>
+                    <path d="M62 75 C64 90 66 105 70 115" stroke="#4caf50" stroke-width="10" stroke-linecap="round"/>
+                </svg>
+            </div>
+            <div class="success-text">Buckled Up!</div>
+            <div class="success-subtitle">Drive safe & stay focused</div>
+        </div>
+    </div>
+</div>
+
+<!-- =============================================
+     LOADER
+============================================== -->
+<div class="loader" id="loader">
+    <div class="loader-spinner"></div>
+    <div class="loader-text">Loading DriveFocus</div>
+</div>
+
+<!-- =============================================
+     PAUSE WARNING MODAL
+============================================== -->
+<div class="pause-warning-modal" id="pause-warning-modal">
+    <div class="pause-warning-content">
+        <div class="pause-warning-icon"><svg viewBox="0 0 24 24" width="36" height="36" fill="#ff9800"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg></div>
+        <div class="pause-warning-title">Session Paused</div>
+        <div class="pause-warning-text">
+            You're losing 1 credit per minute while paused. <br>
+            Resume to continue your focus session!
+        </div>
+        
+        <div class="pause-penalty">
+            <div class="penalty-item">
+                <div class="penalty-value" id="penalty-credits-display">-0</div>
+                <div class="penalty-label">Credits Lost</div>
+            </div>
+            <div class="penalty-item">
+                <div class="penalty-value" id="penalty-time-lost">0:00</div>
+                <div class="penalty-label">Time Paused</div>
+            </div>
+        </div>
+        
+        <button class="btn-resume-focus" onclick="closePauseWarning()">
+            Resume Focus
+        </button>
+    </div>
+</div>
+
+<!-- =============================================
+     END SESSION CONFIRMATION MODAL
+============================================== -->
+<div class="end-session-modal" id="end-session-modal">
+    <div class="end-session-content">
+        <div class="end-session-icon"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#ff9800" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 L22 20 L2 20 Z"/><path d="M12 10v4"/><path d="M12 17.2v.1"/></svg></div>
+        <h2>End Session Early?</h2>
+        <p>You haven't completed the route yet.</p>
+        <div class="end-session-warning">
+            <div class="warning-item">No credits awarded</div>
+            <div class="warning-item">Focus time not saved</div>
+            <div class="warning-item">Distance not tracked</div>
+        </div>
+        <div class="end-session-buttons">
+            <button class="btn-continue-driving" onclick="closeEndSessionModal()">Keep Driving</button>
+            <button class="btn-confirm-end" onclick="confirmEndSession()">End Anyway</button>
+        </div>
+    </div>
+</div>
+
+<!-- =============================================
+     CREDIT SHOP MODAL
+============================================== -->
+<div class="credit-shop-modal" id="credit-shop-modal">
+    <div class="credit-shop-content">
+        <div class="credit-shop-header">
+            <h2>Buy Credits</h2>
+            <button class="credit-shop-close" onclick="closeCreditShop()">✕</button>
+        </div>
+        
+        <p class="credit-shop-desc">Get more credits to unlock cars faster!</p>
+        
+        <div class="credit-packages">
+            <div class="credit-package" onclick="buyCredits('small')">
+                <div class="package-credits">FC 50</div>
+                <div class="package-bonus"></div>
+                <div class="package-price">£0.99</div>
+            </div>
+            
+            <div class="credit-package popular" onclick="buyCredits('medium')">
+                <div class="package-badge">POPULAR</div>
+                <div class="package-credits">FC 200</div>
+                <div class="package-bonus"></div>
+                <div class="package-price">£2.99</div>
+            </div>
+            
+            <div class="credit-package best-value" onclick="buyCredits('large')">
+                <div class="package-badge">BEST VALUE</div>
+                <div class="package-credits">FC 500</div>
+                <div class="package-bonus"></div>
+                <div class="package-price">£5.99</div>
+            </div>
+        </div>
+        
+        <!-- DONATION SECTION -->
+        <div class="donation-section">
+            <div class="donation-divider">
+                <span>or support the developer</span>
+            </div>
+            
+            <div class="donation-box">
+                <div class="donation-header">
+                    <span class="donation-title">Buy Me a Coffee</span>
+                </div>
+                <p class="donation-desc">If DriveFocus earns a spot in your routine, you can tip the developer.</p>
+                
+                <div class="donation-amounts">
+                    <button class="donation-preset" onclick="setDonation(1)">£1</button>
+                    <button class="donation-preset" onclick="setDonation(3)">£3</button>
+                    <button class="donation-preset" onclick="setDonation(5)">£5</button>
+                    <button class="donation-preset" onclick="setDonation(10)">£10</button>
+                </div>
+                
+                <div class="donation-custom">
+                    <span class="donation-currency">£</span>
+                    <input type="number" id="donation-amount" class="donation-input" placeholder="Custom" min="1" max="100" value="3">
+                </div>
+                
+                <button class="donation-btn" onclick="processDonation()">
+                    Donate
+                </button>
+
+                <p class="donation-note">Doesn't buy credits — it just keeps the project going.</p>
+            </div>
+        </div>
+        
+        <div class="credit-shop-footer">
+            <p>Secure payment via Stripe</p>
+        </div>
+    </div>
+</div>
+
+
+<!-- Firebase SDK -->
+<script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-functions-compat.js"></script>
+
+<!-- Config (MUST load before auth.js and app.js) -->
+<script src="config.js?v=33"></script>
+
+<!-- Auth -->
+<script src="auth.js?v=33"></script>
+
+<!-- App Script -->
+<script src="app.js?v=40"></script>
+
+<!-- Landing Page Controls -->
+<script>
+// Landing page and auth modal functions
+function openAuthModal() {
+    var modal = document.getElementById('auth-modal-overlay');
+    if (modal) modal.classList.add('active');
+}
+
+function closeAuthModal() {
+    var modal = document.getElementById('auth-modal-overlay');
+    if (modal) modal.classList.remove('active');
+}
+
+function hideLandingPage() {
+    var landing = document.getElementById('landing-page');
+    if (landing) landing.classList.add('hidden');
+    closeAuthModal();
+}
+
+function showLandingPage() {
+    var landing = document.getElementById('landing-page');
+    if (landing) {
+        landing.classList.remove('hidden');
+        // Scroll landing page to top
+        landing.scrollTop = 0;
+    }
+    // Hide all app screens
+    document.querySelectorAll('.screen').forEach(function(s) {
+        s.classList.remove('active');
+    });
+    // Also scroll window to top
+    window.scrollTo(0, 0);
+}
+
+// Close modal on escape key
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+        closeAuthModal();
+    }
+});
+
+// Close modal when clicking overlay background
+document.getElementById('auth-modal-overlay').addEventListener('click', function(e) {
+    if (e.target === this) {
+        closeAuthModal();
+    }
+});
+
+// Landing page: reveal elements as they scroll into view
+(function() {
+    var landing = document.getElementById('landing-page');
+    if (!landing) return;
+    var els = landing.querySelectorAll('.landing-reveal');
+    if (!('IntersectionObserver' in window)) {
+        els.forEach(function(el) { el.classList.add('in'); });
+        return;
+    }
+    var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('in');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { root: landing, threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
+    els.forEach(function(el) { observer.observe(el); });
+})();
+
+// Landing page: background colour shifts with scroll (teal -> deep teal -> near-black)
+(function() {
+    var landing = document.getElementById('landing-page');
+    if (!landing) return;
+    var stops = [[13, 138, 138], [8, 82, 94], [13, 13, 16]];
+    var ticking = false;
+
+    function colourAt(t) {
+        var scaled = t * (stops.length - 1);
+        var i = Math.min(Math.floor(scaled), stops.length - 2);
+        var lt = scaled - i;
+        var a = stops[i], b = stops[i + 1];
+        var c = a.map(function(v, k) { return Math.round(v + (b[k] - v) * lt); });
+        return 'rgb(' + c.join(',') + ')';
+    }
+
+    function update() {
+        ticking = false;
+        var max = landing.scrollHeight - landing.clientHeight;
+        var t = max > 0 ? Math.min(landing.scrollTop / max, 1) : 0;
+        landing.style.setProperty('--landing-bg', colourAt(t));
+    }
+
+    landing.addEventListener('scroll', function() {
+        if (!ticking) {
+            ticking = true;
+            requestAnimationFrame(update);
+        }
+    }, { passive: true });
+    update();
+})();
+</script>
+
+</body>
+</html>

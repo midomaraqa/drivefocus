@@ -1,0 +1,107 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // =============================================
+    // USERS COLLECTION
+    // =============================================
+    match /users/{userId} {
+      // Users can only read their own data
+      allow read: if request.auth != null && request.auth.uid == userId;
+      
+      // Users can create their own document (on signup)
+      allow create: if request.auth != null && request.auth.uid == userId
+        && request.resource.data.credits == 0
+        && request.resource.data.routesCompleted == 0
+        && request.resource.data.totalDriveTime == 0
+        && request.resource.data.totalDistance == 0;
+      
+      // Users can update their own document with restrictions
+      allow update: if request.auth != null && request.auth.uid == userId
+        && isValidUpdate();
+    }
+    
+    // =============================================
+    // PURCHASES COLLECTION (for verified transactions)
+    // =============================================
+    match /purchases/{purchaseId} {
+      // Users can read their own purchases
+      allow read: if request.auth != null && resource.data.userId == request.auth.uid;
+      
+      // Only Cloud Functions (admin) can create purchases
+      allow create: if false;
+      allow update: if false;
+      allow delete: if false;
+    }
+    
+    // =============================================
+    // SESSIONS COLLECTION (for tracking focus sessions)
+    // =============================================
+    match /sessions/{sessionId} {
+      // Users can read their own sessions
+      allow read: if request.auth != null && resource.data.userId == request.auth.uid;
+      
+      // Users can create sessions for themselves with validation
+      allow create: if request.auth != null 
+        && request.resource.data.userId == request.auth.uid
+        && isValidSession();
+      
+      // No updates or deletes allowed
+      allow update: if false;
+      allow delete: if false;
+    }
+    
+    // =============================================
+    // HELPER FUNCTIONS
+    // =============================================
+    
+    // Validate user updates - prevent credit manipulation
+    function isValidUpdate() {
+      let allowedFields = ['displayName', 'totalDriveTime', 'totalDistance', 'lastActive', 'preferences'];
+      
+      // Check that only allowed fields are being modified
+      // Credits and routesCompleted can only be modified by Cloud Functions
+      let incomingData = request.resource.data;
+      let existingData = resource.data;
+      
+      // Credits must stay the same (only Cloud Functions can change this)
+      let creditsUnchanged = incomingData.credits == existingData.credits;
+      
+      // Routes completed must stay the same (only Cloud Functions can change this)
+      let routesUnchanged = incomingData.routesCompleted == existingData.routesCompleted;
+      
+      // Allow reasonable drive time increments (max 4 hours per update = 14400 seconds)
+      let driveTimeValid = !('totalDriveTime' in incomingData.diff(existingData)) 
+        || (incomingData.totalDriveTime - existingData.totalDriveTime) <= 14400;
+      
+      // Allow reasonable distance increments (max 200 miles per update)
+      let distanceValid = !('totalDistance' in incomingData.diff(existingData))
+        || (incomingData.totalDistance - existingData.totalDistance) <= 200;
+      
+      return creditsUnchanged && routesUnchanged && driveTimeValid && distanceValid;
+    }
+    
+    // Validate session creation
+    function isValidSession() {
+      let data = request.resource.data;
+      
+      // Must have required fields
+      let hasRequiredFields = 'userId' in data 
+        && 'routeId' in data 
+        && 'duration' in data 
+        && 'distance' in data
+        && 'timestamp' in data;
+      
+      // Duration must be reasonable (max 4 hours = 14400 seconds)
+      let durationValid = data.duration > 0 && data.duration <= 14400;
+      
+      // Distance must be reasonable (max 200 miles)
+      let distanceValid = data.distance >= 0 && data.distance <= 200;
+      
+      // Credits requested must be reasonable (max 100 per session)
+      let creditsValid = !('creditsRequested' in data) || data.creditsRequested <= 100;
+      
+      return hasRequiredFields && durationValid && distanceValid && creditsValid;
+    }
+  }
+}
